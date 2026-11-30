@@ -2108,8 +2108,27 @@ input,select,textarea{ font-family: inherit; }
 
   @media (max-width: 640px){
     .rf-cta-row{ flex-direction:column; align-items:stretch; }
-    .rf-btn{ justify-content:center; text-align:center; }
-    .rf-btn-secondary span{ text-align:center; }
+    .rf-btn{
+      justify-content:center;
+      text-align:center;
+      white-space:nowrap;
+      font-size:14px;
+      padding:14px 16px;
+    }
+    .rf-btn-secondary span{ white-space:nowrap; }
+    .rf-eyebrow{
+      display:inline-flex;
+      align-items:center;
+      justify-content:flex-start;
+      max-width:100%;
+      text-align:left;
+      letter-spacing:0.08em;
+      font-size:10.5px;
+      line-height:1.5;
+      padding:10px 14px 10px 12px;
+    }
+    .rf-eyebrow .rf-dot{ margin-top:0; flex-shrink:0; align-self:center; }
+    .rf-eyebrow-text{ text-align:left; }
     .rf-trust-row{ flex-direction:column; align-items:flex-start; gap:14px; }
     .rf-trust-top{ flex-direction:column; align-items:flex-start; gap:12px; }
     .rf-rating-block{
