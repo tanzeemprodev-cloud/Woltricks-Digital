@@ -2110,25 +2110,25 @@ input,select,textarea{ font-family: inherit; }
     .rf-cta-row{ flex-direction:column; align-items:stretch; }
     .rf-btn{ justify-content:center; text-align:center; }
     .rf-btn-secondary span{ text-align:center; }
-    .rf-trust-row{ flex-direction:column; align-items:stretch; gap:16px; }
-    .rf-trust-top{ flex-direction:column; align-items:flex-start; gap:14px; }
+    .rf-trust-row{ flex-direction:column; align-items:flex-start; gap:14px; }
+    .rf-trust-top{ flex-direction:column; align-items:flex-start; gap:12px; }
     .rf-rating-block{
-      display:grid;
-      grid-template-columns:auto 1fr;
-      column-gap:10px;
-      row-gap:1px;
+      display:flex;
+      flex-wrap:nowrap;
       align-items:center;
+      gap:8px;
     }
-    .rf-stars{ grid-row:1 / span 2; }
+    .rf-stars{ grid-row:auto; }
     .rf-rating-score,
     .rf-rating-count{ white-space:nowrap; }
     .rf-trust-platforms{
       border-left:none;
       padding-left:0;
-      width:100%;
-      display:grid;
-      grid-template-columns:1fr 1fr;
-      gap:8px 12px;
+      width:auto;
+      display:flex;
+      flex-wrap:wrap;
+      align-items:center;
+      gap:8px 16px;
     }
     .rf-verified-badge{ align-items:flex-start; }
     .rf-rating{ border-left:none; padding-left:0; }
