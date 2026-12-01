@@ -321,7 +321,8 @@ input,select,textarea{ font-family: inherit; }
   box-shadow: 0 0 0 4px rgba(246,168,95,0.22);
 }
 .hero-eyebrow .stars svg{ width:12px; height:12px; fill: var(--navy); }
-.hero h1{
+.hero h1,
+.hero .hero-slide-text h2{
   color:#fff; font-size: clamp(38px, 5.6vw, 66px); font-weight:800; letter-spacing:-0.02em;
   text-shadow: 0 10px 40px rgba(0,0,0,0.35);
 }
@@ -406,7 +407,8 @@ input,select,textarea{ font-family: inherit; }
     padding-top: calc(var(--site-top-h) + 32px);
     padding-bottom: 88px;
   }
-  .hero h1{ font-size: clamp(38px, 5.6vw, 55px); }
+  .hero h1,
+  .hero .hero-slide-text h2{ font-size: clamp(38px, 5.6vw, 55px); }
   .hero-eyebrow{ margin-bottom: 26px; }
   .hero p.sub{ margin-top: 22px; }
   .hero-actions{ margin-top: 32px; }
@@ -1339,7 +1341,8 @@ input,select,textarea{ font-family: inherit; }
   .rf-hero-inner,
   .rf-about-grid,
   .rf-mv-grid{ padding-left:18px; padding-right:18px; }
-  .hero h1{ font-size: 34px; }
+  .hero h1,
+  .hero .hero-slide-text h2{ font-size: 34px; }
   .hero-actions .btn,
   .services-more .btn,
   .wl-cta-row .btn,
@@ -2137,7 +2140,7 @@ input,select,textarea{ font-family: inherit; }
       gap:40px;
       padding-bottom:48px;
     }
-    h1{ max-width:none; }
+    .rf-h1{ max-width:none; }
     .rf-hero-sub{ max-width:none; }
     .rf-seo-widget{ display:none; }
     .rf-mv-grid{ grid-template-columns:1fr; }
