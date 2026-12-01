@@ -161,7 +161,7 @@ input,select,textarea{ font-family: inherit; }
 .portfolio-media .ph-img.pos-top{
   object-position:center 12%;
 }
-.portfolio-media .ph-img.pos-left{
+.ph-img.pos-left{
   object-fit:cover;
   object-position:left center;
 }
@@ -656,6 +656,7 @@ input,select,textarea{ font-family: inherit; }
   gap:20px;
   margin-bottom:64px;
 }
+.core-services-band .cr-services{ margin-bottom:0; }
 .cr-svc-row{
   display:flex;
   align-items:center;
@@ -733,6 +734,7 @@ input,select,textarea{ font-family: inherit; }
   color:#fff;
 }
 .cr-quote-meta span{
+  display:inline-flex; align-items:center; gap:6px;
   font-size:12.5px;
   color: rgba(255,255,255,0.62);
 }
@@ -998,9 +1000,9 @@ input,select,textarea{ font-family: inherit; }
 }
 .testi-more:hover{ color:#fff; }
 .testi-person{ display:flex; align-items:center; gap:10px; margin-top:auto; padding-top:20px; flex-wrap:nowrap; }
-.testi-person > div{ display:flex; align-items:center; gap:8px; min-width:0; flex-wrap:nowrap; }
+.testi-person > div{ display:flex; flex-direction:column; align-items:flex-start; gap:2px; min-width:0; }
 .testi-avatar{ width:44px; height:44px; border-radius:50%; object-fit:cover; background: linear-gradient(135deg, var(--teal-light), var(--mint)); display:block; flex-shrink:0; }
-.testi-person strong{ display:inline; font-size:14px; white-space:nowrap; }
+.testi-person strong{ display:block; font-size:14px; white-space:nowrap; line-height:1.2; }
 .testi-person span{ font-size:12.5px; color: rgba(255,255,255,0.55); white-space:nowrap; }
 .testi-person .testi-country{
   display:inline-flex; align-items:center; gap:6px; margin-top:0;
@@ -1008,7 +1010,7 @@ input,select,textarea{ font-family: inherit; }
   white-space:nowrap;
 }
 .testi-flag{
-  width:18px; height:12px; object-fit:cover; border-radius:2px;
+  width:18px; height:12px; display:block; border-radius:2px;
   box-shadow: 0 0 0 1px rgba(255,255,255,0.18);
   flex-shrink:0;
 }
