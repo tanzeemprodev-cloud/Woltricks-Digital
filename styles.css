@@ -161,6 +161,10 @@ input,select,textarea{ font-family: inherit; }
 .portfolio-media .ph-img.pos-top{
   object-position:center 12%;
 }
+.portfolio-media .ph-img.pos-left{
+  object-fit:cover;
+  object-position:left center;
+}
 
 /* ============================================================
    ANNOUNCEMENT + NAVBAR
