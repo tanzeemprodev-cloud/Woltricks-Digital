@@ -1013,6 +1013,14 @@ input,select,textarea{ font-family: inherit; }
   box-shadow: 0 0 0 1px rgba(255,255,255,0.18);
   flex-shrink:0;
 }
+.testi-person .testi-repeat{
+  margin-left:auto;
+  flex-shrink:0;
+  font-size:12px;
+  font-weight:600;
+  color: rgba(255,255,255,0.78);
+  white-space:nowrap;
+}
 .testi-controls{ display:flex; justify-content:center; gap:12px; margin-top:40px; position:relative; z-index:2; }
 .testi-dot{ width:9px; height:9px; border-radius:50%; background: rgba(255,255,255,0.3); transition: all .3s ease; border:none; padding:0; }
 .testi-dot.active{ background: var(--mint); width:26px; border-radius:100px; }
